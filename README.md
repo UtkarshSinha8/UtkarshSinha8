@@ -1,10 +1,17 @@
-# Hi, I'm Utkarsh Sinha
+# Hi, I am Utkarsh Sinha 
 
-> Backend Engineer • Distributed Systems • AI Infrastructure
+> Building backend systems with modern AI infrastructure.
 
-I build production backend systems focused on distributed architectures, retrieval augmented generation (RAG), concurrent inference, and cloud-native deployments.
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-Recent graduate from VIT with a Springer publication in AI. Currently building production AI systems using Go, NestJS, Redis, PostgreSQL, pgvector, Docker, and modern cloud infrastructure.
+Backend engineering graduate passionate about distributed systems, scalable APIs, and AI-powered applications. I enjoy building end-to-end projects and deploying them using modern cloud technologies.
 
 ---
 
@@ -14,7 +21,7 @@ Recent graduate from VIT with a Springer publication in AI. Currently building p
 
 **Live Application**
 
-https://utkarsh-ai-copilot.netlify.app/
+[![Live Demo](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://utkarsh-ai-copilot.netlify.app/)
 
 Production-grade AI operations platform featuring semantic search, retrieval augmented generation, document ingestion, multi-tenant authentication, streaming AI responses, and background processing.
 
@@ -22,17 +29,17 @@ Production-grade AI operations platform featuring semantic search, retrieval aug
 
 Frontend
 
-https://github.com/UtkarshSinha8/ai-copilot-ui
+[![Frontend Repository](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/UtkarshSinha8/ai-copilot-ui)
 
 Backend
 
-https://github.com/UtkarshSinha8/ai-copilot-backend
+[![Backend Repository](https://img.shields.io/badge/Backend-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://github.com/UtkarshSinha8/ai-copilot-backend)
 
 ---
 
 ### Distributed AI Inference Gateway
 
-https://github.com/UtkarshSinha8/distributed-ai-gateway-go
+[![Inference Gateway](https://img.shields.io/badge/Distributed_AI_Gateway-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/UtkarshSinha8/distributed-ai-gateway-go)
 
 High-performance inference gateway written in Go supporting concurrent LLM routing, Server Sent Events streaming, Redis-backed queues, worker pools, and production observability.
 
@@ -220,32 +227,22 @@ Semantic Retrieval
 LLM Response
 
 ---
+## Live Demo
 
-## Screenshots
+Experience the production deployment here:
 
-### Landing Page
+**AI Operations Copilot**
 
-<img src="YOUR_SCREENSHOT_FOLDER/login.png" width="100%">
+[![Live Demo](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://utkarsh-ai-copilot.netlify.app/)
 
----
+The platform includes:
 
-### Dashboard
-
-<img src="YOUR_SCREENSHOT_FOLDER/dashboard.png" width="100%">
-
----
-
-### AI Copilot
-
-<img src="YOUR_SCREENSHOT_FOLDER/copilot.png" width="100%">
-
----
-
-### Knowledge Base
-
-<img src="YOUR_SCREENSHOT_FOLDER/kb.png" width="100%">
-
----
+- AI Copilot with Server Sent Events (SSE) streaming
+- RAG Chat powered by pgvector semantic search
+- Knowledge Base document ingestion
+- Multi-tenant authentication with RBAC
+- Background document processing using BullMQ
+- Redis embedding cache with 72× latency improvement
 
 ## System Architecture
 
@@ -627,21 +624,13 @@ rather than prototype level applications.
 
 # Connect With Me
 
-LinkedIn
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Utkarsh_Sinha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-sinha07)
 
-https://www.linkedin.com/in/utkarsh-sinha07
+[![GitHub](https://img.shields.io/badge/GitHub-UtkarshSinha8-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UtkarshSinha8)
 
-GitHub
+[![Gmail](https://img.shields.io/badge/Gmail-utkarshsinha0804%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:utkarshsinha0804@gmail.com)
 
-https://github.com/UtkarshSinha8
-
-Email
-
-utkarshsinha0804@gmail.com
-
-Research Paper
-
-https://doi.org/10.1007/978-981-96-7131-1_20
+[![Springer Publication](https://img.shields.io/badge/Springer-ICICC_2025-4CAF50?style=for-the-badge)](https://doi.org/10.1007/978-981-96-7131-1_20)
 
 ---
 
